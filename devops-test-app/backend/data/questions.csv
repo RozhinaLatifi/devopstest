@@ -1,0 +1,51 @@
+id,test_id,question_text,question_type,points
+1,1,A pod is crashing with CrashLoopBackOff status. Which command should you use FIRST to investigate the issue?,multiple_choice,10
+2,1,You need to expose a deployment named nginx-app on port 80. Which command creates a NodePort service?,multiple_choice,10
+3,1,What is the correct way to drain a node before performing maintenance while ensuring pods are rescheduled?,multiple_choice,10
+4,1,You need to create a persistent volume claim that uses 10Gi of storage. Which storageClassName should reference an existing StorageClass?,multiple_choice,10
+5,1,A deployment has 3 replicas but only 1 pod is running. Which command helps diagnose why pods are not being scheduled?,multiple_choice,10
+6,1,You need to configure a pod to use a specific service account. Which field in the pod spec is required?,multiple_choice,10
+7,1,What is the correct command to backup all resources in the production namespace to a YAML file?,multiple_choice,10
+8,1,A pod needs to access sensitive database credentials. What is the MOST secure way to provide these credentials?,multiple_choice,10
+9,1,You need to update a deployment image without downtime. Which strategy should be used?,multiple_choice,10
+10,1,How do you check the logs of a previously crashed container in a pod?,multiple_choice,10
+11,2,Your Docker container is running but the application inside is not accessible. You exposed port 8080. What is the most likely issue?,multiple_choice,10
+12,2,You need to minimize Docker image size for a Python application. Which base image strategy is BEST?,multiple_choice,10
+13,2,A multi-stage Dockerfile build is failing at the second stage. What is the correct way to copy artifacts from the first stage named builder?,multiple_choice,10
+14,2,You need to limit container memory to 512MB and CPU to 0.5 cores. Which docker run flags are correct?,multiple_choice,10
+15,2,Your application needs to persist data across container restarts. Which Docker volume type provides the best performance?,multiple_choice,10
+16,2,You need to connect three containers that should communicate with each other. What is the recommended approach?,multiple_choice,10
+17,2,A container is using too much disk space. Which command helps identify large unused images and containers?,multiple_choice,10
+18,2,You need to pass environment variables securely to a container without exposing them in docker inspect. What should you use?,multiple_choice,10
+19,2,Your Docker build is taking too long. Which Dockerfile practice would MOST improve build speed?,multiple_choice,10
+20,2,You need to run a container that automatically restarts unless explicitly stopped. Which restart policy should you use?,multiple_choice,10
+21,3,A Jenkins pipeline fails intermittently with Out of Memory errors. What is the FIRST step to resolve this?,multiple_choice,10
+22,3,You need to trigger a Jenkins job only when changes are pushed to the main branch. Which webhook configuration is required?,multiple_choice,10
+23,3,A declarative pipeline needs to run different stages based on the branch name. What is the correct syntax?,multiple_choice,10
+24,3,You need to securely store AWS credentials for use in Jenkins pipelines. What is the BEST practice?,multiple_choice,10
+25,3,Your Jenkins pipeline needs to run tests in parallel across 3 different environments. Which approach should you use?,multiple_choice,10
+26,3,A pipeline stage should only run if the previous stage succeeded AND it is a production deployment. How do you implement this?,multiple_choice,10
+27,3,You need to archive build artifacts that are over 100MB. What is the most efficient Jenkins approach?,multiple_choice,10
+28,3,Jenkins jobs are queuing because all executors are busy. What is the BEST way to increase capacity?,multiple_choice,10
+29,3,You need to implement a manual approval step before deploying to production. Which pipeline syntax is correct?,multiple_choice,10
+30,3,Build artifacts from one job need to be used in another downstream job. What Jenkins feature should you use?,multiple_choice,10
+31,4,You have a terraform apply that is modifying resources you did not intend to change. What should you do FIRST?,multiple_choice,10
+32,4,Your team needs to share Terraform state across multiple developers. What is the recommended approach?,multiple_choice,10
+33,4,A Terraform module needs to output values for use in another module. How do you properly define and reference outputs?,multiple_choice,10
+34,4,You need to import an existing AWS resource into Terraform state. What is the correct command sequence?,multiple_choice,10
+35,4,Your Terraform apply is failing due to a resource limit. You need to increase timeout. Where should this be configured?,multiple_choice,10
+36,4,You want to prevent accidental deletion of a critical production database. What Terraform feature should you use?,multiple_choice,10
+37,4,Multiple resources need the same tags applied. What is the MOST maintainable way to achieve this in Terraform?,multiple_choice,10
+38,4,You need to create different configurations for dev staging and prod environments. What Terraform feature is BEST?,multiple_choice,10
+39,4,A Terraform plan shows unwanted changes every time you run it even when nothing changed. What is likely the issue?,multiple_choice,10
+40,4,You need to execute a shell script after a resource is created. Which Terraform construct should you use?,multiple_choice,10
+41,5,Your CodePipeline deployment to production failed. How do you rollback to the previous version quickly?,multiple_choice,10
+42,5,You need to implement blue-green deployment for an ECS service. Which AWS service combination is MOST appropriate?,multiple_choice,10
+43,5,CloudWatch logs from your Lambda function are missing. What is the MOST likely cause?,multiple_choice,10
+44,5,You need to automatically trigger a CodePipeline when code is pushed to CodeCommit. What should you configure?,multiple_choice,10
+45,5,Your application on EC2 needs to access S3 buckets. What is the MOST secure method to provide credentials?,multiple_choice,10
+46,5,You need to implement infrastructure as code for AWS resources. Which service provides native AWS support?,multiple_choice,10
+47,5,An Auto Scaling group is not scaling up despite high CPU usage. What should you check FIRST?,multiple_choice,10
+48,5,You need to deploy a containerized application with automatic scaling and load balancing. Which AWS service is BEST?,multiple_choice,10
+49,5,You need to monitor application performance and set alerts for response time over 2 seconds. Which AWS service should you use?,multiple_choice,10
+50,5,Your CodeBuild project needs access to secrets stored in AWS Secrets Manager. How should you configure this?,multiple_choice,10

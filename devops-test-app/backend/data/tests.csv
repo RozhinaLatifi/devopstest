@@ -1,0 +1,6 @@
+id,title,description,duration_minutes,passing_score,created_at
+1,CKA - Certified Kubernetes Administrator,Professional-level Kubernetes administration exam covering cluster management deployment and troubleshooting,60,66,2025-11-11T00:00:00
+2,DCA - Docker Certified Associate,Comprehensive Docker certification exam testing container orchestration networking and security,45,70,2025-11-11T00:00:00
+3,Jenkins Professional Certification,Advanced CI/CD pipeline design implementation and troubleshooting with Jenkins,50,65,2025-11-11T00:00:00
+4,HashiCorp Terraform Associate,Infrastructure as Code certification covering Terraform workflows modules and state management,55,70,2025-11-11T00:00:00
+5,AWS Certified DevOps Engineer,Professional AWS DevOps exam covering automation monitoring CI/CD and infrastructure provisioning,65,72,2025-11-11T00:00:00

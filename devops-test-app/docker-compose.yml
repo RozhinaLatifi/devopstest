@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    container_name: devops_test_backend
+    ports:
+      - "4000:5000"
+    volumes:
+      - ./backend/data:/app/data
+    networks:
+      - devops_network
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: devops_test_frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - devops_network
+    restart: unless-stopped
+
+networks:
+  devops_network:
+    driver: bridge

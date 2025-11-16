@@ -1,0 +1,11 @@
+id,result_id,question_id,selected_option_id,is_correct,points_earned
+1,1,41,164,False,0
+2,1,42,167,False,0
+3,1,43,170,False,0
+4,1,44,175,False,0
+5,1,45,179,False,0
+6,1,46,182,False,0
+7,1,47,186,False,0
+8,1,48,191,False,0
+9,1,49,194,False,0
+10,1,50,199,False,0

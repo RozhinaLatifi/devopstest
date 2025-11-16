@@ -1,0 +1,201 @@
+id,question_id,option_text,is_correct
+1,1,kubectl get pods,False
+2,1,kubectl logs <pod-name>,True
+3,1,kubectl describe deployment,False
+4,1,kubectl top nodes,False
+5,2,kubectl expose deployment nginx-app --port=80 --type=NodePort,True
+6,2,kubectl create service nginx-app --port=80,False
+7,2,kubectl apply -f service.yaml --type=NodePort,False
+8,2,kubectl port-forward nginx-app 80:80,False
+9,3,kubectl drain <node-name> --ignore-daemonsets,True
+10,3,kubectl delete node <node-name>,False
+11,3,kubectl cordon <node-name>,False
+12,3,kubectl taint nodes <node-name> maintenance=true:NoSchedule,False
+13,4,Use storageClassName field to reference existing StorageClass,True
+14,4,Use volumeName field to create new storage,False
+15,4,Use persistentVolumeReclaimPolicy: Recycle,False
+16,4,Storage is automatically allocated without storageClassName,False
+17,5,kubectl describe replicaset,True
+18,5,kubectl get deployments,False
+19,5,kubectl logs deployment/nginx-app,False
+20,5,kubectl get events --sort-by=.metadata.creationTimestamp,False
+21,6,serviceAccountName in the pod spec,True
+22,6,serviceAccount in the container spec,False
+23,6,accountName in metadata,False
+24,6,rbac in the pod annotations,False
+25,7,kubectl get all -n production -o yaml > backup.yaml,True
+26,7,kubectl backup --namespace=production > backup.yaml,False
+27,7,kubectl export namespace production > backup.yaml,False
+28,7,kubectl describe -n production --all > backup.yaml,False
+29,8,Use Kubernetes Secrets with encryption at rest enabled,True
+30,8,Store credentials in environment variables in deployment YAML,False
+31,8,Mount credentials as a ConfigMap,False
+32,8,Include credentials in the container image,False
+33,9,RollingUpdate strategy with maxSurge and maxUnavailable configured,True
+34,9,Recreate strategy,False
+35,9,Delete all pods then create new ones,False
+36,9,Blue-Green deployment without Kubernetes support,False
+37,10,kubectl logs <pod-name> --previous,True
+38,10,kubectl logs <pod-name> --tail=100,False
+39,10,kubectl describe pod <pod-name>,False
+40,10,kubectl logs <pod-name> --crashed,False
+41,11,The container port and host port mapping is incorrect or missing,True
+42,11,Docker is not running properly,False
+43,11,The image is corrupted,False
+44,11,The container needs to be restarted,False
+45,12,Use alpine-based images and multi-stage builds,True
+46,12,Use full ubuntu images with all tools,False
+47,12,Install all dependencies in a single layer,False
+48,12,Use latest tag for all base images,False
+49,13,COPY --from=builder /app/build /app,True
+50,13,COPY /app/build /app,False
+51,13,RUN cp builder:/app/build /app,False
+52,13,ADD --from=builder /app/build /app,False
+53,14,docker run -m 512m --cpus=0.5 <image>,True
+54,14,docker run --memory=512 --cpu=0.5 <image>,False
+55,14,docker run --mem-limit=512MB --cpu-limit=0.5 <image>,False
+56,14,docker run -memory 512m -cpu 0.5 <image>,False
+57,15,Docker named volumes,True
+58,15,Bind mounts from host,False
+59,15,tmpfs mounts,False
+60,15,Anonymous volumes,False
+61,16,Create a custom Docker network and connect containers to it,True
+62,16,Use --link flag when starting containers,False
+63,16,Use host networking for all containers,False
+64,16,Manually configure IP addresses for each container,False
+65,17,docker system df and docker system prune,True
+66,17,docker ps -a --size,False
+67,17,docker images --filter dangling=true,False
+68,17,docker volume ls,False
+69,18,Use Docker secrets or external secret management tools,True
+70,18,Pass environment variables with -e flag,False
+71,18,Store in .env file in container,False
+72,18,Use ENV in Dockerfile,False
+73,19,Order Dockerfile commands with least frequently changing first and leverage build cache,True
+74,19,Use larger base images with pre-installed tools,False
+75,19,Run apt update in every RUN command,False
+76,19,Disable build cache with --no-cache,False
+77,20,--restart unless-stopped,True
+78,20,--restart always,False
+79,20,--restart on-failure,False
+80,20,--restart no,False
+81,21,Increase Java heap size in Jenkins configuration or use memory limits,True
+82,21,Restart Jenkins immediately,False
+83,21,Delete all old builds,False
+84,21,Disable all plugins,False
+85,22,Configure GitHub/GitLab webhook with branch filter for main branch,True
+86,22,Use cron trigger to check every minute,False
+87,22,Manually trigger builds after each push,False
+88,22,Set up email notifications,False
+89,23,Use when directive with branch condition in stage,True
+90,23,Use if statement in scripted pipeline syntax,False
+91,23,Create separate Jenkinsfiles for each branch,False
+92,23,Use post actions to check branch,False
+93,24,Use Jenkins Credentials Plugin to store secrets,True
+94,24,Store credentials in Jenkinsfile as plain text,False
+95,24,Put credentials in environment variables on Jenkins server,False
+96,24,Store in version control with encryption,False
+97,25,Use parallel directive with multiple stages,True
+98,25,Create separate jobs for each environment,False
+99,25,Run stages sequentially with environment variables,False
+100,25,Use matrix builds without parallel execution,False
+101,26,Use when directive combining conditions with allOf,True
+102,26,Use multiple nested if statements,False
+103,26,Run stages unconditionally and fail later,False
+104,26,Use post actions to check conditions,False
+105,27,Store artifacts in external artifact repository like Nexus or Artifactory,True
+106,27,Use archiveArtifacts step for all files,False
+107,27,Store in Jenkins workspace,False
+108,27,Email artifacts to team members,False
+109,28,Add more Jenkins agent nodes horizontally,True
+110,28,Increase executors on master node only,False
+111,28,Reduce number of jobs,False
+112,28,Restart Jenkins more frequently,False
+113,29,Use input step in pipeline,True
+114,29,Use sleep and manual restart,False
+115,29,Use when condition with manual parameter,False
+116,29,Use post action with approval,False
+117,30,Use Copy Artifact plugin or stash/unstash in pipeline,True
+118,30,Copy files manually between workspaces,False
+119,30,Store artifacts in Git repository,False
+120,30,Use shared workspace for all jobs,False
+121,31,Run terraform plan and review changes before applying,True
+122,31,Run terraform apply with -auto-approve,False
+123,31,Delete the state file and start over,False
+124,31,Run terraform destroy first,False
+125,32,Use remote backend with state locking like S3 with DynamoDB,True
+126,32,Store state file in Git repository,False
+127,32,Use local state file and share via email,False
+128,32,Each developer uses separate state files,False
+129,33,Use output blocks in module and reference with module.name.output_name,True
+130,33,Use return statements in modules,False
+131,33,Use environment variables to pass values,False
+132,33,Access module variables directly,False
+133,34,terraform import <resource_type>.<resource_name> <resource_id> then add config,True
+134,34,terraform add <resource_id>,False
+135,34,terraform sync <resource_name>,False
+136,34,Manually edit state file,False
+137,35,Use timeouts block in resource configuration,True
+138,35,Increase timeout in terraform.tfvars,False
+139,35,Use sleep command in provisioner,False
+140,35,Set timeout in provider block only,False
+141,36,Use lifecycle block with prevent_destroy = true,True
+142,36,Use depends_on to protect resources,False
+143,36,Add comments in code,False
+144,36,Use terraform lock command,False
+145,37,Use locals or variables with default tags merged with resource-specific tags,True
+146,37,Copy-paste tags to each resource,False
+147,37,Use a provisioner to add tags,False
+148,37,Create a module for tags only,False
+149,38,Use workspaces or separate tfvars files per environment,True
+150,38,Use separate Terraform installations,False
+151,38,Hard-code values for each environment,False
+152,38,Use branches in Git for each environment,False
+153,39,Resources have computed values or timestamps that change,True
+154,39,Terraform version mismatch,False
+155,39,State file is corrupted,False
+156,39,Providers are not initialized,False
+157,40,Use provisioner block with local-exec or remote-exec,True
+158,40,Use depends_on only,False
+159,40,Use lifecycle hooks,False
+160,40,Run script manually after terraform apply,False
+161,41,Use AWS CodeDeploy rollback feature or redeploy previous version,True
+162,41,Delete all resources and start over,False
+163,41,Manually fix production servers,False
+164,41,Wait for automatic recovery,False
+165,42,ALB with Target Groups for blue-green switching and ECS services,True
+166,42,Single ALB with manual DNS changes,False
+167,42,Route 53 with weighted routing only,False
+168,42,CloudFront with origin switching,False
+169,43,Lambda execution role lacks CloudWatch Logs permissions,True
+170,43,CloudWatch is disabled in the region,False
+171,43,Lambda function code has errors,False
+172,43,Log retention period expired,False
+173,44,Create CloudWatch Events rule triggered by CodeCommit events,True
+174,44,Use SNS topic to notify CodePipeline,False
+175,44,Set up cron job to poll CodeCommit,False
+176,44,Manually trigger pipeline after commits,False
+177,45,Assign IAM role to EC2 instance with S3 access policy,True
+178,45,Store AWS access keys in application configuration,False
+179,45,Use root account credentials,False
+180,45,Hard-code credentials in application code,False
+181,46,AWS CloudFormation,True
+182,46,AWS Config,False
+183,46,AWS Systems Manager,False
+184,46,AWS CloudTrail,False
+185,47,Check CloudWatch alarms and Auto Scaling policies configuration,True
+186,47,Manually add more instances,False
+187,47,Restart all instances,False
+188,47,Change instance types,False
+189,48,Amazon ECS with Fargate or Amazon EKS,True
+190,48,EC2 instances with manual configuration,False
+191,48,Lambda functions only,False
+192,48,Elastic Beanstalk with single instance,False
+193,49,Amazon CloudWatch with custom metrics and alarms,True
+194,49,AWS X-Ray only,False
+195,49,AWS Config rules,False
+196,49,AWS CloudTrail logs,False
+197,50,Reference secrets in buildspec.yml using AWS Secrets Manager integration,True
+198,50,Store secrets in buildspec.yml in plain text,False
+199,50,Pass secrets as CodeBuild environment variables in console,False
+200,50,Store secrets in S3 bucket with public access,False
